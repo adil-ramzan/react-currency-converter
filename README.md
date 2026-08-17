@@ -1,11 +1,11 @@
-# Currency Converter
+# React Currency Converter
 
-A responsive currency conversion application built with **React.js** and **Tailwind CSS**. It provides a clean interface for converting amounts between different currencies using exchange-rate data.
+A modern, responsive currency converter built with **React.js** and **Tailwind CSS**, featuring real-time exchange rates and currency swapping.
 
 ## Tech Stack
 
 * React.js
-* JavaScript (ES6+)
+* JavaScript
 * Tailwind CSS
 * Vite
 * REST API
@@ -13,19 +13,6 @@ A responsive currency conversion application built with **React.js** and **Tailw
 ## Features
 
 * Real-time currency conversion
-* Support for multiple currencies
-* Currency swap functionality
-* Responsive and modern UI
-* Reusable React components
-* Custom React hook for fetching currency data
-
-## Installation
-
-```bash
-npm install
-npm run dev
-```
-
-## License
-
-This project is open source and available for learning and personal use.
+* Currency swapping
+* Multiple currency support
+* Responsive UI
